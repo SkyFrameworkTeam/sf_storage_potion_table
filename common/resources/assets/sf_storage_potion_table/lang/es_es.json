@@ -1,0 +1,6 @@
+{
+  "item.sf_storage_potion_table.potion_table_upgrade": "Mejora de mesa de pociones",
+  "item.sf_storage_potion_table.potion_table_upgrade.tooltip": "Un soporte de pociones dentro del almacén. Destila mientras la zona esté cargada.",
+  "gui.sf_storage_potion_table.tab": "Pociones",
+  "gui.sf_storage_potion_table.tab.tooltip": "Mesa de pociones"
+}

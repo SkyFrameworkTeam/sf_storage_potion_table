@@ -1,0 +1,6 @@
+{
+  "item.sf_storage_potion_table.potion_table_upgrade": "Potion Table Upgrade",
+  "item.sf_storage_potion_table.potion_table_upgrade.tooltip": "A brewing stand inside the storage. Brews while the area is loaded.",
+  "gui.sf_storage_potion_table.tab": "Potions",
+  "gui.sf_storage_potion_table.tab.tooltip": "Potion Table"
+}
