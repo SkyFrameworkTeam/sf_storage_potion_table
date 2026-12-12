@@ -1,0 +1,41 @@
+{
+  "mod_id": "sf_storage_potion_table",
+  "name": "Sophisticated Storage: Potion Table",
+  "package": "com.skyframework.storagepotiontable",
+  "main_class": "PotionTableFabric",
+  "client_class": "PotionTableFabricClient",
+  "description": "Mejora para Sophisticated Storage: un soporte de pociones dentro de cofres, barriles y cajas de Sophisticated.",
+  "mixins": false,
+  "fabric": {
+    "libs": [
+      "sophisticatedcore-1.21.1-1.2.9.21.168.jar",
+      "sophisticatedstorage-1.21.1-1.3.7.9.139.jar",
+      "ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar"
+    ],
+    "nested": true,
+    "access_widener": true,
+    "depends": {
+      "sophisticatedstorage": ">=1.21.1-1.3.7",
+      "sophisticatedcore": ">=1.21.1-1.2.9"
+    }
+  },
+  "neoforge": {
+    "libs": [
+      "sophisticatedcore-1.21.1-1.5.16.2422.jar",
+      "sophisticatedstorage-1.21.1-1.6.8.2196.jar"
+    ],
+    "runtime": [],
+    "depends": [
+      [
+        "sophisticatedstorage",
+        "[1.6.0,)",
+        "required"
+      ],
+      [
+        "sophisticatedcore",
+        "[1.5.15,)",
+        "required"
+      ]
+    ]
+  }
+}
