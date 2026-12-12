@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sf_storage_potion_table:item/potion_table_upgrade"
+  }
+}
