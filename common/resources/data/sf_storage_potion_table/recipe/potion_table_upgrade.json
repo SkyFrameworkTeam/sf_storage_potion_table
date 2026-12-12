@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "BUB",
+    " G "
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:brewing_stand"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    },
+    "U": {
+      "item": "sophisticatedstorage:upgrade_base"
+    },
+    "G": {
+      "item": "minecraft:glass_bottle"
+    }
+  },
+  "result": {
+    "id": "sf_storage_potion_table:potion_table_upgrade",
+    "count": 1
+  }
+}
