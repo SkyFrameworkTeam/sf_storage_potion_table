@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "sf_storage_potion_table",
+  "version": "${version}",
+  "name": "Sophisticated Storage: Potion Table",
+  "description": "Mejora para Sophisticated Storage: un soporte de pociones dentro de cofres, barriles y cajas de Sophisticated.",
+  "authors": [
+    "SkyFramework"
+  ],
+  "license": "GPL-3.0-only",
+  "icon": "assets/sf_storage_potion_table/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.skyframework.storagepotiontable.PotionTableFabric"
+    ],
+    "client": [
+      "com.skyframework.storagepotiontable.client.PotionTableFabricClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "sophisticatedstorage": ">=1.21.1-1.3.7",
+    "sophisticatedcore": ">=1.21.1-1.2.9"
+  },
+  "accessWidener": "sf_storage_potion_table.accesswidener"
+}
